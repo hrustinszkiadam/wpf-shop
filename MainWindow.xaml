@@ -18,6 +18,6 @@
         
         <Button Content="New Order" Width="200" Height="50" Click="NewOrder" Grid.Row="0" Grid.Column="0" />
         <Button Content="Delete" Width="200" Height="50" Grid.Column="1" Grid.Row="0" Click="DeleteRow" />
-        <DataGrid Name="ordersDatagrid" Grid.Row="1" AutoGenerateColumns="True" CanUserAddRows="False" SelectionMode="Single" SelectionUnit="FullRow" Margin="0, 10, 0, 0" ColumnWidth="*" HorizontalContentAlignment="Center" RowEditEnding="SaveChangedRow" Grid.ColumnSpan="2" />
+        <DataGrid Name="ordersDatagrid" Grid.Row="1" AutoGenerateColumns="True" CanUserAddRows="False" CanUserDeleteRows="False" SelectionMode="Single" SelectionUnit="FullRow" Margin="0, 10, 0, 0" ColumnWidth="*" HorizontalContentAlignment="Center" RowEditEnding="SaveChangedRow" Grid.ColumnSpan="2" />
     </Grid>
 </Window>
